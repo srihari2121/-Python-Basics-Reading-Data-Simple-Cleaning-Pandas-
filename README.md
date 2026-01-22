@@ -1,0 +1,1 @@
+This repo contains a simple, reproducible data cleaning pipeline built in Python using pandas, using the tested.csv Titanic dataset. The goal is to take a raw CSV with missing values and inconsistent types and produce an analysis-ready dataset plus a notebook that documents the steps.
